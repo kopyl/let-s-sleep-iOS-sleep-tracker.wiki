@@ -8,7 +8,7 @@ Replace
 ```
 
 with
-```
+```swift
 #Preview {
     let config = ModelConfiguration(isStoredInMemoryOnly: true)
     let container = try! ModelContainer(for: SleepEntry.self, configurations: config)
