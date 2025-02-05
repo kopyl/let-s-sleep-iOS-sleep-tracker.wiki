@@ -1,7 +1,7 @@
 ### Add SwiftData to previews:
 
 Replace
-```
+```swift
 #Preview {
     ContentView()
 }
